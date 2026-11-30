@@ -5,10 +5,10 @@ description = "Summary of packages maintained under django-commons organization"
 authors = [
     { name = "Ülgen Sarıkavak", email = "foss@ulgenwanders.net" },
 ]
-requires-python = "==3.14.*"
+requires-python = "==3.15.*"
 classifiers = [
     "Programming Language :: Python :: 3 :: Only",
-    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
 ]
 dependencies = [
     "tabulate==0.10.0",
