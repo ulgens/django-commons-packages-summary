@@ -14,7 +14,7 @@ repos:
       - id: trailing-whitespace
 
   - repo: https://github.com/tox-dev/pyproject-fmt
-    rev: v2.31.3
+    rev: v2.31.6
     hooks:
       - id: pyproject-fmt
 
@@ -24,12 +24,12 @@ repos:
       - id: validate-pyproject
 
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.13.10
+    rev: 0.14.0
     hooks:
       - id: uv-lock
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.6
+    rev: v0.17.8
     hooks:
       - id: ruff-check
         args: [--exit-non-zero-on-fix]
@@ -43,10 +43,10 @@ repos:
         files: ^renovate.json5$
         language: python
         additional_dependencies:
-          - pyjson5==2.0.1
+          - pyjson5==2.1.0
 
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.33.1
+    rev: v1.34.0
     hooks:
       - id: zizmor
         args: ["--no-progress", "--persona=auditor"]
